@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang='es'><head><meta charset='UTF-8'>
+<title>Reporte Selenium - OPSAVER</title>
+<style>
+body{font-family:Arial,sans-serif;margin:30px;color:#333;}
+h1{color:#222;}
+table{border-collapse:collapse;width:100%;margin-top:20px;}
+th,td{border:1px solid #ccc;padding:10px;text-align:left;}
+th{background:#eee;}
+.ok{color:green;font-weight:bold;}
+.fail{color:red;font-weight:bold;}
+</style></head><body>
+<h1>OPSAVER - Reporte de pruebas Selenium</h1>
+<p><strong>Fecha:</strong> 02/12/2026 20:14:24</p>
+<p><strong>Total de pruebas:</strong> 13</p>
+<p><strong>Aprobadas:</strong> 13</p>
+<p><strong>Fallidas:</strong> 0</p>
+<table>
+<tr><th>Prueba</th><th>Resultado</th><th>Detalle</th></tr>
+<tr><td>LOGIN-01</td><td class='ok'>APROBADA</td><td>Verifica que el usuario pueda iniciar sesi&#243;n con credenciales v&#225;lidas.</td></tr>
+<tr><td>LOGIN-02</td><td class='ok'>APROBADA</td><td>Verifica que el sistema rechace el inicio de sesi&#243;n con una contrase&#241;a incorrecta.</td></tr>
+<tr><td>LOGIN-03</td><td class='ok'>APROBADA</td><td>Verifica que el formulario impida el env&#237;o cuando los campos obligatorios est&#225;n vac&#237;os.</td></tr>
+<tr><td>MEDICO-01</td><td class='ok'>APROBADA</td><td>Verifica que se pueda registrar un m&#233;dico con informaci&#243;n v&#225;lida.</td></tr>
+<tr><td>MEDICO-02</td><td class='ok'>APROBADA</td><td>Verifica que el sistema rechace un correo electr&#243;nico con formato inv&#225;lido.</td></tr>
+<tr><td>MEDICO-03</td><td class='ok'>APROBADA</td><td>Verifica el l&#237;mite m&#225;ximo de 150 caracteres permitido para el nombre del m&#233;dico.</td></tr>
+<tr><td>MEDICO-04</td><td class='ok'>APROBADA</td><td>Verifica que se pueda consultar correctamente un m&#233;dico registrado.</td></tr>
+<tr><td>MEDICO-05</td><td class='ok'>APROBADA</td><td>Verifica que el sistema devuelva HTTP 404 al consultar un m&#233;dico inexistente.</td></tr>
+<tr><td>MEDICO-06</td><td class='ok'>APROBADA</td><td>Verifica que se puedan actualizar los datos de un m&#233;dico registrado.</td></tr>
+<tr><td>MEDICO-07</td><td class='ok'>APROBADA</td><td>Verifica que el sistema rechace un correo electr&#243;nico inv&#225;lido durante la edici&#243;n.</td></tr>
+<tr><td>MEDICO-08</td><td class='ok'>APROBADA</td><td>Verifica que el m&#233;dico eliminado deje de aparecer en el listado.</td></tr>
+<tr><td>MEDICO-09</td><td class='ok'>APROBADA</td><td>Verifica que al cancelar la eliminaci&#243;n, el m&#233;dico permanezca en el listado.</td></tr>
+<tr><td>MEDICO-10</td><td class='ok'>APROBADA</td><td>Verifica el comportamiento del sistema al consultar un m&#233;dico utilizando el identificador m&#237;nimo (0).</td></tr>
+</table>
+</body></html>

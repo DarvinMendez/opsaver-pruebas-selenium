@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="opsaver.csproj" />
+  <Project Path="opsaver.SeleniumTests/opsaver.SeleniumTests.csproj" Id="38e124d0-3585-47f5-8010-3c3bae30257f" />
+</Solution>
