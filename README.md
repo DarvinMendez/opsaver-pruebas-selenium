@@ -1,4 +1,4 @@
-# OPSAVER — Pruebas automatizadas con Selenium
+﻿# OPSAVER — Pruebas automatizadas con Selenium
 
 **Información y transparencia para una atención médica más segura.**
 
@@ -199,3 +199,14 @@ El proyecto contiene 13 escenarios de prueba:
 - Las credenciales deben configurarse localmente.
 - Los resultados pueden variar según el estado de la base de datos y la configuración del entorno.
 - Las capturas y el reporte corresponden a la ejecución documentada en la carpeta `Evidencias`.
+## Repositorio
+
+Repositorio público en GitHub:
+
+https://github.com/DarvinMendez/opsaver-pruebas-selenium
+
+Para obtener una copia local:
+
+```bash
+git clone https://github.com/DarvinMendez/opsaver-pruebas-selenium.git
+```
